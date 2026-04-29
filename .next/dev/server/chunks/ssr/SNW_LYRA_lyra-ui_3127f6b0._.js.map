@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/vignesh/SNW/LYRA/lyra-ui/src/app/portal/layout.tsx"],"sourcesContent":["export default function CandidatePortalLayout({\n    children,\n}: {\n    children: React.ReactNode\n}) {\n    // Full-screen layout for the immersive assessment experience\n    return <>{children}</>\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS,sBAAsB,EAC1C,QAAQ,EAGX;IACG,6DAA6D;IAC7D,qBAAO;kBAAG;;AACd"}},
+    {"offset": {"line": 20, "column": 0}, "map": {"version":3,"sources":["file:///Users/vignesh/SNW/LYRA/lyra-ui/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,6IACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

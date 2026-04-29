@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///Users/vignesh/SNW/LYRA/lyra-ui/src/app/api/dashboard/route.ts"],"sourcesContent":["\nimport { NextResponse } from 'next/server';\n\nexport async function GET() {\n    const stats = {\n        activeAssessments: \"12\",\n        totalCandidates: \"1,204\",\n        completionRate: \"87%\",\n        pendingReviews: \"5\",\n        activeRoles: [\n            { role: \"Senior Full Stack Engineer\", cands: 45, status: \"Active\", progress: 65, id: \"role_01\" },\n            { role: \"Product Designer (UX/UI)\", cands: 28, status: \"Active\", progress: 40, id: \"role_02\" },\n            { role: \"DevOps Engineer Lead\", cands: 12, status: \"Draft\", progress: 10, id: \"role_03\" },\n        ]\n    };\n\n    return NextResponse.json(stats);\n}\n"],"names":[],"mappings":";;;;AACA;;AAEO,eAAe;IAClB,MAAM,QAAQ;QACV,mBAAmB;QACnB,iBAAiB;QACjB,gBAAgB;QAChB,gBAAgB;QAChB,aAAa;YACT;gBAAE,MAAM;gBAA8B,OAAO;gBAAI,QAAQ;gBAAU,UAAU;gBAAI,IAAI;YAAU;YAC/F;gBAAE,MAAM;gBAA4B,OAAO;gBAAI,QAAQ;gBAAU,UAAU;gBAAI,IAAI;YAAU;YAC7F;gBAAE,MAAM;gBAAwB,OAAO;gBAAI,QAAQ;gBAAS,UAAU;gBAAI,IAAI;YAAU;SAC3F;IACL;IAEA,OAAO,6KAAY,CAAC,IAAI,CAAC;AAC7B"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/vignesh/SNW/LYRA/lyra-ui/src/app/dashboard/page.tsx"],"sourcesContent":["\"use client\"\n\nimport { redirect } from \"next/navigation\"\n\nexport default function DashboardRedirect() {\n    redirect(\"/\")\n}\n"],"names":[],"mappings":";;;;AAEA;AAFA;;AAIe,SAAS;IACpB,IAAA,2KAAQ,EAAC;AACb"}}]
+}

@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/assessments/layout,_N_T_/assessments/active/layout,_N_T_/assessments/active/page,_N_T_/assessments/active"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/assessments/active/__PAGE__",
+    "/assessments/active",
+    "/assessments",
+    "/_index",
+    "/_head"
+  ]
+}

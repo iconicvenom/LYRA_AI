@@ -1,0 +1,12 @@
+{
+  "/assessments/page": "app/assessments/page.js",
+  "/candidates/page": "app/candidates/page.js",
+  "/create-assessment/page": "app/create-assessment/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/evaluation/page": "app/evaluation/page.js",
+  "/integrity/page": "app/integrity/page.js",
+  "/page": "app/page.js",
+  "/portal/page": "app/portal/page.js",
+  "/portal/results/[id]/page": "app/portal/results/[id]/page.js",
+  "/portal/test/page": "app/portal/test/page.js"
+}

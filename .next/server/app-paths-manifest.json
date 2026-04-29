@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/candidates/route": "app/api/candidates/route.js",
+  "/api/dashboard/route": "app/api/dashboard/route.js",
+  "/api/leaderboard/route": "app/api/leaderboard/route.js",
+  "/assessments/active/page": "app/assessments/active/page.js",
+  "/assessments/page": "app/assessments/page.js",
+  "/candidates/[id]/page": "app/candidates/[id]/page.js",
+  "/candidates/page": "app/candidates/page.js",
+  "/create-assessment/page": "app/create-assessment/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/evaluation/page": "app/evaluation/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/integrity/page": "app/integrity/page.js",
+  "/page": "app/page.js",
+  "/portal/page": "app/portal/page.js",
+  "/portal/profile/page": "app/portal/profile/page.js",
+  "/portal/results/[id]/page": "app/portal/results/[id]/page.js",
+  "/portal/results/page": "app/portal/results/page.js",
+  "/portal/test/page": "app/portal/test/page.js"
+}

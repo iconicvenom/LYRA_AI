@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/candidates/route": "/api/candidates",
+  "/api/dashboard/route": "/api/dashboard",
+  "/api/leaderboard/route": "/api/leaderboard",
+  "/assessments/active/page": "/assessments/active",
+  "/assessments/page": "/assessments",
+  "/candidates/[id]/page": "/candidates/[id]",
+  "/candidates/page": "/candidates",
+  "/create-assessment/page": "/create-assessment",
+  "/dashboard/page": "/dashboard",
+  "/evaluation/page": "/evaluation",
+  "/favicon.ico/route": "/favicon.ico",
+  "/integrity/page": "/integrity",
+  "/page": "/",
+  "/portal/page": "/portal",
+  "/portal/profile/page": "/portal/profile",
+  "/portal/results/[id]/page": "/portal/results/[id]",
+  "/portal/results/page": "/portal/results",
+  "/portal/test/page": "/portal/test"
+}

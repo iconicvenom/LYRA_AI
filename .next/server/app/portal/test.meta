@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/portal/layout,_N_T_/portal/test/layout,_N_T_/portal/test/page,_N_T_/portal/test"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/portal/test/__PAGE__",
+    "/portal/test",
+    "/portal",
+    "/_index",
+    "/_head"
+  ]
+}
